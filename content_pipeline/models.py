@@ -31,30 +31,30 @@ class ContentPage:
         conn.close()
         return self.id
 
-@dataclass  # ← You forgot this decorator!
-class ProcessedContent:  # ← Capital C in Content
+@dataclass
+class ProcessedContent:
     """Represents processed content from a page."""
-    page_id: int  # ← Not url! We link to the pages table by ID
-    markdown: str  # ← Just "markdown", not "markdown_html"
-    category: str  # ← It's a string type, not "general category"
-    nhse_category: str  # ← String type, not "nhse taxonomy"
+    page_id: int
+    markdown: str
+    category: str
+    nhse_category: str
     processed_at: datetime
     id: Optional[int] = None
 
-def save(self, db_path: str = 'pipeline.db') -> int:
-    """Save processed content to database. Returns the assigned ID."""
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
+    def save(self, db_path: str = 'pipeline.db') -> int:
+        """Save processed content to database."""
+        conn = sqlite3.connect(db_path)
+        cursor = conn.cursor()
 
-    cursor.execute('''
-        INSERT INTO processed_content (page_id, markdown, category, nhse_category, processed_at)
-        VALUES (?, ?, ?, ?, ?)
-    ''', (self.page_id, self.markdown, self.category, self.nhse_category, self.processed_at.isoformat()))
+        cursor.execute('''
+            INSERT INTO processed_content (page_id, markdown, category, nhse_category, processed_at)
+            VALUES (?, ?, ?, ?, ?)
+        ''', (self.page_id, self.markdown, self.category, self.nhse_category, self.processed_at.isoformat()))
 
-    self.id = cursor.lastrowid
-    conn.commit()
-    conn.close()
-    return self.id
+        self.id = cursor.lastrowid
+        conn.commit()
+        conn.close()
+        return self.id
 
 @dataclass
 class ContentEvaluation:
