@@ -134,10 +134,13 @@ if __name__ == "__main__":
 
     # Test URLs
     test_urls = [
-        "https://www.england.nhs.uk/about/",
-        "https://www.england.nhs.uk/patient-safety/",
-        "https://www.england.nhs.uk/statistics/",
-    ]
+   # Add these new ones:
+    "https://www.england.nhs.uk/long-read/workforce-and-training/",
+    "https://www.england.nhs.uk/commissioning/",
+    "https://www.england.nhs.uk/improvement-hub/",
+    "https://www.england.nhs.uk/quality-service-improvement-and-redesign/",
+    "https://www.england.nhs.uk/digitaltechnology/",
+]
 
     scraper = ContentScraper("https://www.england.nhs.uk")
     page_ids = scraper.scrape_urls(test_urls)
