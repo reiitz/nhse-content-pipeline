@@ -1,0 +1,306 @@
+export const TAXONOMY = [
+  {
+    "Category": "Topic",
+    "Sub-category": [
+      {"Addiction": "Information related to substance abuse, dependence, and addiction treatment, including alcohol, drugs, and behavioral addictions."},
+      {"Advanced clinical practice": "Resources and information related to advanced clinical practice roles, such as advanced nurse practitioners, physician associates, and other advanced healthcare professionals."},
+      {"Antimicrobial resistance": "Content focused on the growing problem of antimicrobial resistance, strategies for prevention, and responsible use of antibiotics and other antimicrobial agents."},
+      {"Armed forces": "Information pertaining to the healthcare and wellbeing of armed forces personnel, veterans, and their families."},
+      {"Cancer": "Information and resources regarding cancer prevention, diagnosis, treatment, research, and support services."},
+      {"Children and young people": "Content related to the health and wellbeing of children and young people, including physical, mental, and social aspects."},
+      {"Community care": "Resources pertaining to healthcare services delivered in community settings, such as homes, clinics, and community centers."},
+      {"Cosmetic procedures": "Information concerning cosmetic procedures, including surgical and non-surgical treatments, regulations, and ethical considerations."},
+      {"Covid 19": "Information, guidance, research, and updates specifically related to the COVID-19 pandemic."},
+      {"Critical care": "Information on the management of critically ill patients in intensive care units and other critical care settings."},
+      {"Dementia": "Resources related to dementia, including diagnosis, care, support, and research."},
+      {"Digital skills": "Content focusing on the development and enhancement of digital skills for healthcare professionals and patients."},
+      {"End of life care": "Information concerning palliative care, hospice care, and support for patients and families facing the end of life."},
+      {"Genomics": "Resources related to genomics and its application in healthcare, including genetic testing, personalized medicine, and genomic research."},
+      {"Global health": "Content focused on health issues and challenges that transcend national borders, including international collaborations and health disparities."},
+      {"Health academia": "Information related to health-related academic research, education, and training programs."},
+      {"Health inequalities": "Content focusing on disparities in health outcomes and access to healthcare based on factors such as socioeconomic status, ethnicity, and geographic location."},
+      {"Infection management": "Resources and information regarding the prevention, diagnosis, and treatment of infections in healthcare settings."},
+      {"Knowledge management": "Content related to the organization, storage, and sharing of knowledge and information within the healthcare sector."},
+      {"Learning disability and autism": "Information and resources concerning the care and support of individuals with learning disabilities and autism."},
+      {"Long term conditions": "Content related to the management of chronic diseases and long-term health conditions."},
+      {"Maternity": "Resources pertaining to pregnancy, childbirth, and postnatal care."},
+      {"Medicines optimisation": "Information focused on improving the safety, effectiveness, and efficiency of medication use."},
+      {"Mental health": "Content related to mental health conditions, treatment, and support services."},
+      {"Neonatal": "Resources focused on the care of newborn infants, especially those who are premature or have medical complications."},
+      {"NHS Screening Services": "Information about the various screening programs offered by the NHS for early detection of diseases."},
+      {"Personalised care": "Content regarding tailoring healthcare to individual needs and preferences."},
+      {"Prevention and public health": "Resources and information on preventing diseases and promoting public health through various interventions and strategies."},
+      {"Primary care": "Information related to healthcare services provided by general practitioners and other primary care providers."},
+      {"Quality": "Content focusing on quality improvement initiatives and standards in healthcare."},
+      {"Sexual and reproductive health": "Resources pertaining to sexual health, contraception, and reproductive health services."},
+      {"Urgent and emergency care": "Information related to the provision of urgent and emergency medical care."},
+      {"Workforce planning": "Information about planning and forecasting the healthcare workforce needs, including skills, shortages, and recruitment"},
+       {"Workforce transformation": "Information about transforming the healthcare workforce to meet changing demands and improve care delivery, involving technology, and skill uplift."}
+    ]
+  },
+  {
+    "Category": "Profession",
+    "Sub-category": [
+      {"Advanced critical care practitioners": "Professionals who are equipped to to deal with emergencies in critial care, working in a multi disciplinary team."},
+      {"Allied health professionals": "This includes the following occupations that all work within the NHS."},
+      {"Ambulance service team": "Includes all staff within the ambulance service who respond to and deal with medical emergencies."},
+      {"Dental professionals": "Including dentist and dental nurses, professional responsible for dealing with dental health issues and performing procedures"},
+      {"Health informaticians": "IT jobs within healthcare that are linked to data collection and presentation, often with a focus on improving efficiency."},
+      {"Healthcare scientists": "Scientists working within the NHS often analysing samples and interpreting results in a laboratory."},
+      {"Management professionals": "Administrative roles within the NHS focused on running a healthcare institution, a team or project"},
+      {"Medical associate professionals": "Medical professionals with varied specialities who operate under medical supervision but are not a doctor or nurse"},
+      {"Medical doctors professionals": "Medical doctors with a varied range of specialities "},
+      {"Midwife": "A healthcare professional trained to assist women during pregnancy, childbirth, and the postpartum period."},
+      {"Nurses": "Registered nurses who provide direct patient care in various settings"},
+      {"Pharmacy professionals": "Professionals dedicated to dispensing medication and delivering pharmaceutical advice and treatment"},
+      {"Psychological professionals": "Professional focused on improving psychological health and wellbeing"},
+      {"Public health professionals": "Professionals that provide Public health information and advice at a local and national level"}
+    ]
+  },
+  {
+    "Category": "Tags",
+    "Sub-category": [
+      {"Advocacy": "Supporting and promoting the rights and interests of patients and healthcare professionals."},
+      {"Apprenticeship": "Structured training programs combining on-the-job experience with formal education."},
+      {"Artificial intelligence and robotics": "Application of AI and robotics to improve healthcare processes and outcomes."},
+      {"Authentication": "Verifying the identity of users and ensuring secure access to healthcare systems."},
+      {"Best practice": "Evidence-based guidelines and recommendations for optimal clinical and administrative practices."},
+      {"Blended learning": "Combining online and in-person learning methods for healthcare education and training."},
+      {"Board development": "Training and support for healthcare organization boards to improve governance and decision-making."},
+      {"Bursaries grants and awards": "Financial assistance programs to support healthcare education, research, and professional development."},
+      {"Cataloguing": "Organizing and describing health information resources for easy retrieval."},
+      {"Circulation and counter activities": "Managing the lending and return of physical resources in healthcare libraries."},
+      {"Collaboration and partnership": "Working with other organizations and stakeholders to achieve common healthcare goals."},
+      {"Consultation": "Seeking expert advice and feedback on healthcare policies, programs, and practices."},
+      {"COVID 19": "Information specifically related to the COVID 19 pandemic"},
+      {"Continuing professional development": "Ongoing learning activities to maintain and enhance healthcare professionals' skills and knowledge."},
+      {"Copyright and licensing": "Legal aspects of using and sharing copyrighted health information resources."},
+      {"Databases": "Collections of health information organized for efficient searching and retrieval."},
+      {"Development needs": "Identifying and addressing the training and skill gaps of healthcare professionals."},
+      {"Digital capability frameworks": "Frameworks for assessing and developing digital skills in the healthcare workforce."},
+      {"Digital health leadership": "Strategies and skills for leading digital transformation initiatives in healthcare organizations."},
+      {"Digital literacy": "The ability to use digital tools and technologies effectively in healthcare settings."},
+      {"Digital roles and career pathways": "Defining roles and career paths for healthcare professionals with digital skills."},
+      {"Discovery": "Tools and methods for finding health information resources."},
+      {"Electronic resources": "Health information resources available in digital formats."},
+      {"Emerging technology": "New and innovative technologies with potential applications in healthcare."},
+      {"Equality impact and diversity": "Assessing the impact of healthcare policies and programs on different population groups and promoting diversity."},
+      {"Evaluation framework": "Frameworks for assessing the effectiveness of healthcare interventions and programs."},
+      {"Events": "Health events such as conferences and workshops."},
+      {"Evidence and knowledge self assessments": "Tools for healthcare professionals to assess their knowledge and skills in specific areas."},
+      {"Fellowships and scholarships": "Financial support for advanced training and research in healthcare."},
+      {"Finance": "Information related to healthcare finance."},
+      {"Graduates": "Healthcare graduates, their experiences and career prospects."},
+      {"Communities of practice": "Groups of healthcare professionals who share knowledge and expertise in specific areas."},
+      {"Health literacy": "The ability of individuals to understand and use health information to make informed decisions."},
+      {"Help and guidance": "Resources providing support and direction for healthcare professionals and patients."},
+      {"Impact and value": "Measuring the impact and value of healthcare interventions and programs."},
+      {"Industry": "The healthcare industry, trends and related information."},
+      {"Innovation": "New ideas and approaches to improve healthcare delivery and outcomes."},
+      {"Inter library loan and document supply": "Obtaining health information resources from other libraries and providers."},
+      {"Knowledge for Healthcare": "Initiatives for promoting knowledge sharing and evidence-based practice in healthcare."},
+      {"Learning and development": "Activities and resources for healthcare education and training."},
+      {"Learning zone": "Online platforms for health education and training."},
+      {"LibKey Nomad": "A browser extension that provides direct access to full-text articles from library subscriptions."},
+      {"Library management systems": "Software for managing library resources and services."},
+      {"Literature searching": "Strategies and techniques for finding relevant health information in the literature."},
+      {"Managing talent": "Strategies for effectively attracting, developing, and retaining healthcare professionals."},
+      {"Marketing and campaigns": "Promotional activities to raise awareness of health services and programs."},
+      {"Mentoring": "Guidance and support provided by experienced healthcare professionals to those early in their career."},
+      {"Mergers": "Mergers of healthcare insitutions."},
+      {"Mobilising evidence and knowledge": "Strategies for translating research evidence into practice."},
+      {"Networking": "Health specific netowkring events"},
+      {"NHS and healthcare systems": "Information about these systems."},
+      {"NHS Digital Academy": "A program for developing digital skills in healthcare leaders."},
+      {"Occupational frameworks": "Frameworks for defining roles and skills in the healthcare workforce."},
+      {"Open access": "Freely available health information resources."},
+      {"Patient information": "Health information intended for patients"},
+      {"Professional Knowledge and Skills Base PKSB": "A framework for defining the knowledge and skills required for healthcare professionals."},
+      {"Placements": "Health related wokr placements."},
+      {"Policy": "Information relating to national healthcare policy ."},
+      {"Professional networks": "Networks of healthcare professionals with specific skills"},
+      {"Quality": "Information relating to improving health quality"},
+      {"Quality and Improvement Outcomes": "Measuring and improving the quality of healthcare services and outcomes."},
+      {"Regional Skills Development Networks": "Networks to promote skills development in specific regions."},
+      {"Repositories": "Online archives for health information resources."},
+      {"Research": "Health research findings and publications."},
+      {"Resource Discovery": "Tools and methods for finding health resources."},
+      {"School leavers": "Information relating to school leavers involved in healthcare"},
+      {"Service delivery": "Models"},
+      {"Social care": "Integration of healthcare."},
+      {"Statistics and data": "Data concerning health"},
+      {"Strategy": "National health strategies"},
+      {"Streamlining": "Improving health efficiency"},
+      {"Sustainability": "The goal of sustainable healthcare"},
+      {"Tools and techniques": "Resources for healthcare interventions."},
+      {"Training": "Training and education for healthcare professionals."},
+      {"Use of technology": "Technology related data in healthcare"},
+      {"User experience": "Methods to improve a patients experience"},
+      {"Wellbeing": "Resources to improve wellbeing"},
+      {"Wider profession": "Involving the wider profession with strategic topics"},
+      {"Workforce": "Workforce related stats and strategies."}
+    ]
+  },
+  {
+    "Category": "Regions",
+    "Sub-category": [
+      {"East of England": "Information relating to the East of England in UK"},
+      {"London": "Data concerning Greater Londong, UK or surrounding areas"},
+      {"Midlands": "Health data relating to the Midlands region of the UK"},
+      {"North east and Yorkshire": "Health and social care data in the North East and Yorkshire UK"},
+      {"North west": "Medical news and statistics for North West"},
+      {"South east": "Health and social care information for the South East and coastal areas of the UK"},
+      {"South west": "Health information from South West UK"},
+      {"National":null}
+     ]
+  },
+  {
+    "Category": "Publication type",
+    "Sub-category": [
+      {"Briefing": "Short reports providing concise summaries of key information."},
+      {"Consultation": "Documents seeking feedback and input from stakeholders on proposed policies or programs."},
+      {"Data and statistics": "Collections of numerical data and statistical analyses related to healthcare."},
+      {"Decision": "Official decisions made by healthcare organizations or government bodies."},
+      {"FOI release": "Information released in response to Freedom of Information requests."},
+      {"Guidance": "Recommendations and advice on best practices for healthcare professionals."},
+      {"Independent report": "Reports prepared by independent organizations or experts on healthcare issues."},
+      {"Letter": "Official correspondence related to healthcare matters."},
+      {"Meeting papers and minutes": "Documents related to healthcare meetings, including agendas, minutes, and supporting materials."},
+      {"Contract": "Legal agreements related to specific health projects projects or other health services or products."},
+      {"Policy or strategy": "Documents outlining the goals, objectives, and approaches of healthcare organizations or government bodies."},
+      {"Promotional material": "Materials designed to promote health services, products, or programs."},
+      {"Regulatory": "Documents outlining rules, standards and regulations within the NHS"},
+      {"Report": "Comprehensive documents providing detailed information and analysis on healthcare topics."},
+      {"Research": "Documents about findings within health research"},
+      {"Statement": "Healthcare facts or data"},
+      {"Data": "Data points and sets"},
+      {"Review": "Information that has been reviewed professionally"},
+      {"Business Plan": "A health service or company business plan"},
+      {"Framework": "Key points and concepts for an organisation model"}
+    ]
+  },
+  {
+    "Category": "Event type",
+    "Sub-category": [
+      {"Seminar": "A gathering to present information relating to healthcare"},
+      {"Workshop": "An educational gathering that aims to educate through interactive participation"},
+      {"Course": "Healthcare related course for educational purposes"},
+      {"Webinar": "An online based medical course"},
+      {"Conference": "Medical confrence"},
+      {"Meeting": "Meeting about healthcare topic"}
+    ]
+  },
+  {
+    "Category": "Media",
+    "Sub-category": [
+      {"Video": "Video"},
+      {"Image": "Image/photo"},
+      {"Podcast": "An audio file"}
+    ]
+  },
+  {
+    "Category": "Recruitment format",
+    "Sub-category": [
+      {"Uncoupled": "Uncoupled recruitment system"},
+      {"Runthrough": "Recuritment process that is runthrough"},
+      {"Standard": "Recruitment process that is standard"},
+      {"NA": "Not Applicable"}
+    ]
+  },
+  {
+    "Category": "Training type",
+    "Sub-category": [
+      {"Foundation": "Foundational healthcare training"},
+      {"Core": "Core medical training"},
+      {"Speciality": "Specific medical training"},
+      {"Higher speciality": "higher specilaity training"},
+      {"Academic": "Acamedic Training"},
+      {"Higher specialist scientist training": "specialist training specifically for a scientists"},
+      {"Scientist training programme": "A program aimed at making scientists for the future"},
+      {"Practitioner training programme": "training plan for a parcititioner"},
+      {"Formal training": "Standard training plan and regime"},
+      {"Self learning": "self learning"},
+      {"Mentoring": "Training from a mentor"}
+    ]
+  },
+  {
+    "Category": "Clinical discipline",
+    "Sub-category": [
+      {"Foundation": "Foundational clinical specialisation"},
+      {"Acute Care Common Stem": "An acute clinical specialisation"},
+      {"Anaesthesia": "Clinical discipline around Anesthesia"},
+      {"Dental": "Dental related clinical course"},
+      {"Emergency Medicine": "Emergency medicine training and teaching"},
+      {"General Practice": "Genral practise training"},
+      {"Medicine": "Medicine training"},
+      {"Obstetrics & Gynaecology": "Training related to babies and childbirth"},
+      {"Ophthalmology": "Eye related training"},
+      {"Paediatrics": "Training for children"},
+      {"Pathology": "Studying disease through samples"},
+      {"Psychiatry": "Trianing for mental health and phycology"},
+      {"Public Health": "Health with a focus on the population"},
+      {"Radiology": "Medical use of radiation and diagnostic methods"},
+      {"Surgery": "Surgical training and knoweldge"}
+    ]
+  },
+  {
+    "Category": "Training qualification",
+    "Sub-category": [
+      {"CPD": "Continuning professional development qualification"},
+      {"PGDip": "post graduate diploma"},
+      {"Vocational": "Working within a profession to be qualified"}
+    ]
+  },
+  {
+    "Category": "Delivery method",
+    "Sub-category": [
+      {"Virtual": "Online deliver method"},
+      {"Physical": "Physical in person deliver method"},
+      {"Hybrid": "In person and some online sessions"}
+    ]
+  },
+  {
+    "Category": "Career stage",
+    "Sub-category": [
+      {"Any": "Any career stage"},
+      {"School college leaver": "Having just left schooling and education"},
+      {"Undergraduate": "An undergraduate medical student"},
+      {"Postgraduate": "Doing a post graduate medical course"},
+      {"First time leader": "Leading for the first time"},
+      {"Senior leader C suite": "A senior leader in the C suite of a company"},
+      {"Board": "Has a role on the board"}
+    ]
+  },
+  {
+    "Category": "News type",
+    "Sub-category": [
+      {"Press release": "Informatoin realsed to the press"},
+      {"Announcement": "Healthcare releated announcment"},
+      {"News": "Health news"},
+      {"Bulletin": "Bulletins regarding healthcare and health policy"}
+    ]
+  },
+  {
+    "Category": "National priorities",
+    "Sub-category": [
+      {"Primary care": "A national health prioirty that is primary care"},
+      {"Community Care": "Important health considerations for the community"},
+      {"Personalised Care": "Considering individual health for the best care"},
+      {"Allied Health Professionals": "Information for the professional development of medics"},
+      {"Advanced Practice": "Increasing skill through advanced practice"},
+      {"Cancer and Diagnostics": "Cancer diagnostic information"},
+      {"Children and Young People": "Health specifically related to yound people"},
+      {"Maternity": "Maternitiy information national goal"},
+      {"Long Term Conditions": "Conditions that will likely last a long time priority for state helath"},
+      {"Prevention and Public Health": "A national health that prevents diseases"},
+      {"Mental Health": "Information relating to mental health"},
+      {"Learning Disability and Autism": "Information from the perspective of learning diasbility and autism"},
+      {"Medical Associate Professions": "Medical associate professional knoweldge"},
+      {"Pharmacy": "Focusing on the pharmacy profession"},
+      {"GP Workforce": "GP workforce stat and news"},
+      {"Expanding undergraduate medical pharmacy and dentistry": "Expanding the numbers of these undergraduate courses"},
+      {"Critical Care": "Critical care resources"},
+      {"NHS Screening Services": "Official screenings serivces offered throughout the NHS"}
+    ]
+  }
+]

@@ -127,7 +127,7 @@ class ContentScraper:
 
 # Test the scraper
 if __name__ == "__main__":
-    from models import init_database
+    from .models import init_database
 
     # Make sure database exists
     init_database()

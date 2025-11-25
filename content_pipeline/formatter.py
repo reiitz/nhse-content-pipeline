@@ -7,8 +7,8 @@ import sqlite3
 from datetime import datetime
 from typing import Optional
 
-from ai_client import GoogleAIClient
-from models import ProcessedContent
+from .ai_client import GoogleAIClient
+from .models import ProcessedContent
 
 class ContentFormatter:
     """Formats HTML content to clean Markdown using LLMs."""
@@ -19,9 +19,10 @@ RULES:
 1. Use # for main headings, ## for subheadings  
 2. Use * for unordered lists
 3. Preserve links as [text](url)
-4. Remove navigation, footers, scripts, styles
-5. Keep only the main content
+4. **IGNORE and REMOVE**: cookie banners, cookie notices, navigation menus, footers, "Skip to content" links, search boxes
+5. Keep ONLY the main page content (the article/information the page is about)
 6. Output ONLY markdown, no explanations
+7. Do not include any cookie consent text
 
 HTML:
 {html}
