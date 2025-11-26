@@ -121,8 +121,18 @@ def init_database(db_path: str = 'pipeline.db'):
             evaluated_at TEXT NOT NULL,
             FOREIGN KEY (content_id) REFERENCES processed_content(id)
         )
+         ''')  
+    # Embeddings table
+    cursor.execute('''
+            CREATE TABLE IF NOT EXISTS embeddings (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                content_id INTEGER NOT NULL UNIQUE,
+                embedding TEXT NOT NULL,
+                model_name TEXT DEFAULT 'text-embedding-004',
+                created_at TEXT NOT NULL,
+                FOREIGN KEY (content_id) REFERENCES processed_content(id)
+            )
     ''')
-
     conn.commit()
     conn.close()
     print(f"✅ Database initialized at {db_path}")
