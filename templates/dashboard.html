@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NHSE Content Pipeline Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        h1 { color: #005eb8; }
+        table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #005eb8; color: white; }
+        tr:hover { background: #f0f4f5; }
+        a { color: #005eb8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .score { font-weight: bold; }
+        .score-high { color: #007f3b; }
+        .score-mid { color: #ffb81c; }
+        .score-low { color: #d5281b; }
+    </style>
+</head>
+<body>
+    <h1>NHSE Content Pipeline Dashboard</h1>
+    <p>{{ content|length }} processed pages</p>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>URL</th>
+            <th>Category</th>
+            <th>Avg Score</th>
+            <th>Action</th>
+        </tr>
+        {% for item in content %}
+        <tr>
+            <td>{{ item[0] }}</td>
+            <td>{{ item[1][:50] }}...</td>
+            <td>{{ item[2] or 'Uncategorised' }}</td>
+            <td class="score {% if item[3] >= 7 %}score-high{% elif item[3] >= 5 %}score-mid{% else %}score-low{% endif %}">
+                {{ item[3] or 'N/A' }}/10
+            </td>
+            <td><a href="/content/{{ item[0] }}">View</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

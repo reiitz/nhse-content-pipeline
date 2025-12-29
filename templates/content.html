@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Content {{ content_id }} - NHSE Pipeline</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        h1 { color: #005eb8; }
+        .back { margin-bottom: 20px; }
+        .back a { color: #005eb8; text-decoration: none; }
+        .card { background: white; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-radius: 4px; }
+        .card h2 { margin-top: 0; color: #005eb8; }
+        .meta { color: #666; margin-bottom: 10px; }
+        .markdown { white-space: pre-wrap; background: #f8f9fa; padding: 15px; border-radius: 4px; max-height: 400px; overflow-y: auto; }
+        .eval-table { width: 100%; border-collapse: collapse; }
+        .eval-table th, .eval-table td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+        .eval-table th { background: #e8edee; }
+        .score { font-weight: bold; }
+        .score-high { color: #007f3b; }
+        .score-mid { color: #ffb81c; }
+        .score-low { color: #d5281b; }
+    </style>
+</head>
+<body>
+    <div class="back"><a href="/">← Back to Dashboard</a></div>
+
+    <h1>Content #{{ content_id }}</h1>
+
+    <div class="card">
+        <h2>Details</h2>
+        <p class="meta"><strong>URL:</strong> {{ url }}</p>
+        <p class="meta"><strong>Category:</strong> {{ category or 'Uncategorised' }}</p>
+    </div>
+
+    <div class="card">
+        <h2>Evaluations</h2>
+        <table class="eval-table">
+            <tr>
+                <th>Criterion</th>
+                <th>Score</th>
+                <th>Feedback</th>
+            </tr>
+            {% for eval in evaluations %}
+            <tr>
+                <td>{{ eval[0] }}</td>
+                <td class="score {% if eval[1] >= 7 %}score-high{% elif eval[1] >= 5 %}score-mid{% else %}score-low{% endif %}">
+                    {{ eval[1] }}/10
+                </td>
+                <td>{{ eval[2] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Formatted Content</h2>
+        <div class="markdown">{{ markdown }}</div>
+    </div>
+</body>
+</html>
