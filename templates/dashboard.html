@@ -15,11 +15,37 @@
         .score-high { color: #007f3b; }
         .score-mid { color: #ffb81c; }
         .score-low { color: #d5281b; }
+        .stats-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 15px; margin-bottom: 30px; }
+        .stat-card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center; }
+        .stat-card .number { font-size: 2em; font-weight: bold; color: #005eb8; }
+        .stat-card .label { color: #666; margin-top: 5px; }
     </style>
 </head>
 <body>
     <h1>NHSE Content Pipeline Dashboard</h1>
-    <p>{{ content|length }} processed pages</p>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="number">{{ stats.pages }}</div>
+            <div class="label">Pages Scraped</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">{{ stats.processed }}</div>
+            <div class="label">Processed</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">{{ stats.embeddings }}</div>
+            <div class="label">Embeddings</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">{{ stats.evaluated }}</div>
+            <div class="label">Evaluated</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">{{ stats.avg_score }}</div>
+            <div class="label">Avg Score</div>
+        </div>
+    </div>
 
     <table>
         <tr>

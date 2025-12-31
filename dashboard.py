@@ -12,12 +12,31 @@ DB_PATH = 'pipeline.db'
 
 @app.route('/')
 def index():
-    """Show all processed content."""
+    """Show all processed content with pipeline statistics."""
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
 
+    # Get pipeline statistics
+    stats = {}
+    cursor.execute('SELECT COUNT(*) FROM pages')
+    stats['pages'] = cursor.fetchone()[0]
+
+    cursor.execute('SELECT COUNT(*) FROM processed_content')
+    stats['processed'] = cursor.fetchone()[0]
+
+    cursor.execute('SELECT COUNT(*) FROM embeddings')
+    stats['embeddings'] = cursor.fetchone()[0]
+
+    cursor.execute('SELECT COUNT(DISTINCT content_id) FROM evaluations')
+    stats['evaluated'] = cursor.fetchone()[0]
+
+    cursor.execute('SELECT ROUND(AVG(score), 1) FROM evaluations')
+    avg = cursor.fetchone()[0]
+    stats['avg_score'] = avg if avg else 'N/A'
+
+    # Get content list
     cursor.execute('''
-        SELECT 
+        SELECT
             pc.id,
             p.url,
             pc.category,
@@ -32,7 +51,7 @@ def index():
     content = cursor.fetchall()
     conn.close()
 
-    return render_template('dashboard.html', content=content)
+    return render_template('dashboard.html', content=content, stats=stats)
 
 
 @app.route('/content/<int:content_id>')
