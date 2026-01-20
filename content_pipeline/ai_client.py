@@ -2,19 +2,25 @@
 Google AI Studio client for LLM operations.
 Week 2: AI-powered content formatting
 """
+import os
+
 import google.generativeai as genai
 from typing import Optional
 import time
 
-# Temporary hardcoded key (same as test_gemini.py)
-API_KEY = "AIzaSyAss9XpaI9qNfIt4ijezmGTb9nzGChtzrM"
 
 class GoogleAIClient:
     """Client for Google AI Studio (Gemini) API calls."""
-    
+
     def __init__(self):
-        """Initialize client with API key."""
-        genai.configure(api_key=API_KEY)
+        """Initialize client with API key from environment variable."""
+        api_key = os.environ.get('GOOGLE_API_KEY')
+        if not api_key:
+            raise ValueError(
+                "GOOGLE_API_KEY environment variable is not set. "
+                "Please set it with your Google AI Studio API key."
+            )
+        genai.configure(api_key=api_key)
         self.model = genai.GenerativeModel('gemini-2.0-flash')
     
     def generate(self, 
