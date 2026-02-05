@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+*.log
+
+# Pipeline output/cache
+category_embeddings.json
+sample_pipeline.*
